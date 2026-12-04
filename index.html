@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sey Fenn-Reef – Author of The Unemployed</title>
+<meta name="description" content="Sey Fenn-Reef writes comic fiction. His debut novel, The Unemployed, is out now on Kindle.">
+<meta property="og:title" content="Sey Fenn-Reef">
+<meta property="og:description" content="Comic fiction. Debut novel The Unemployed out now on Kindle.">
+<meta property="og:image" content="https://seyfennreef.com/the-unemployed.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317150f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23f3ecdf' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #17150f;
+    --night-2: #221f18;
+    --paper: #f3ecdf;
+    --paper-2: #e9e0cf;
+    --ink: #17150f;
+    --muted: #7a7264;
+    --muted-dark: #a89f8e;
+    --gold: #d9a441;
+    --line: rgba(23,21,15,0.14);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* ---------- Top bar ---------- */
+  header.top {
+    position: absolute; inset: 0 0 auto 0; z-index: 5;
+    color: var(--paper);
+  }
+  header.top .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 76px;
+  }
+  .wordmark {
+    font-family: "Inter", system-ui, sans-serif;
+    font-weight: 600; font-size: 0.8rem;
+    letter-spacing: 0.28em; text-transform: uppercase;
+    text-decoration: none;
+  }
+  nav a {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 0.85rem; text-decoration: none;
+    margin-left: 1.6rem; opacity: 0.75;
+  }
+  nav a:hover { opacity: 1; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(1200px 600px at 85% 30%, rgba(217,164,65,0.22), transparent 60%),
+      radial-gradient(700px 500px at 0% 100%, rgba(217,164,65,0.08), transparent 60%),
+      var(--night);
+    color: var(--paper);
+    padding: 140px 0 110px;
+  }
+  .hero::after { /* paper grain */
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.18;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+  .hero .wrap {
+    position: relative; z-index: 1;
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center;
+  }
+  .eyebrow {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); margin: 0 0 1.2rem;
+  }
+  .hero h1 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(3.2rem, 9vw, 6.4rem);
+    line-height: 0.95; letter-spacing: -0.015em;
+    margin: 0 0 1.6rem;
+  }
+  .hero h1 em { font-style: italic; color: var(--gold); }
+  .hero .lede {
+    font-size: 1.25rem; line-height: 1.6;
+    color: var(--paper-2); max-width: 34ch; margin: 0 0 2.2rem;
+  }
+  .hero .lede em { font-style: italic; }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 0.92rem; font-weight: 500;
+    padding: 0.8rem 1.35rem; border-radius: 999px;
+    text-decoration: none; transition: transform .15s, background .15s, color .15s, border-color .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold { background: var(--gold); color: var(--night); }
+  .btn-gold:hover { background: #e6b354; }
+  .btn-ghost { border: 1px solid rgba(243,236,223,0.35); color: var(--paper); }
+  .btn-ghost:hover { border-color: var(--paper); }
+  .btn-dark { background: var(--ink); color: var(--paper); }
+  .btn-dark:hover { background: #2e2a21; }
+  .btn-line { border: 1px solid var(--ink); color: var(--ink); }
+  .btn-line:hover { background: var(--ink); color: var(--paper); }
+  .arrow { font-size: 1.05em; line-height: 1; }
+
+  .cover-stage { position: relative; display: flex; justify-content: center; }
+  .cover-stage::before { /* glow */
+    content: ""; position: absolute; width: 80%; height: 70%; top: 18%;
+    background: radial-gradient(closest-side, rgba(217,164,65,0.55), transparent);
+    filter: blur(30px);
+  }
+  .cover {
+    position: relative; width: min(330px, 78vw); aspect-ratio: 1600 / 2560;
+    border-radius: 3px 6px 6px 3px;
+    box-shadow:
+      0 40px 70px -20px rgba(0,0,0,0.75),
+      0 18px 30px -12px rgba(0,0,0,0.6),
+      inset 0 0 0 1px rgba(255,255,255,0.06);
+    transform: perspective(1400px) rotateY(-14deg) rotateX(3deg) rotate(1.5deg);
+    transition: transform .5s ease;
+    overflow: hidden;
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover::after { /* spine sheen */
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,0.28) 0%, rgba(255,255,255,0.12) 3%, rgba(0,0,0,0) 8%, rgba(0,0,0,0) 85%, rgba(0,0,0,0.12) 100%);
+  }
+  .cover-stage:hover .cover { transform: perspective(1400px) rotateY(-6deg) rotateX(1deg) rotate(0.5deg); }
+  .badge {
+    position: absolute; right: 4%; bottom: 6%; z-index: 2;
+    width: 92px; height: 92px; border-radius: 50%;
+    background: var(--paper); color: var(--night);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-family: "Inter", system-ui, sans-serif; font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.25;
+    transform: rotate(10deg);
+    box-shadow: 0 10px 25px -8px rgba(0,0,0,0.6);
+  }
+
+  /* ---------- About ---------- */
+  section { padding: 110px 0; }
+  .about .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 4rem; align-items: start; }
+  .section-label {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 1rem;
+  }
+  h2 {
+    font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+    font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.05; margin: 0;
+  }
+  .bio p { margin: 0 0 1.3rem; }
+  .pull {
+    margin: 2.2rem 0 0; padding: 1.6rem 0 0;
+    border-top: 1px solid var(--line);
+    font-family: "DM Serif Display", Georgia, serif;
+    font-style: italic; font-size: 1.6rem; line-height: 1.3;
+  }
+  .pull span { color: var(--gold); }
+
+  /* ---------- Books ---------- */
+  .books { background: var(--paper-2); }
+  .books-head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 3rem; flex-wrap: wrap; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2.5rem; }
+  .book-card { display: flex; flex-direction: column; }
+  .book-card .thumb {
+    aspect-ratio: 1600 / 2560; border-radius: 2px 5px 5px 2px; overflow: hidden;
+    box-shadow: 0 22px 40px -18px rgba(23,21,15,0.55), 0 6px 14px -6px rgba(23,21,15,0.3);
+    transition: transform .25s ease, box-shadow .25s ease; margin-bottom: 1.3rem;
+  }
+  .book-card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .book-card:hover .thumb { transform: translateY(-6px); box-shadow: 0 32px 50px -20px rgba(23,21,15,0.6), 0 8px 18px -6px rgba(23,21,15,0.3); }
+  .book-card h3 {
+    font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+    font-size: 1.6rem; line-height: 1.1; margin: 0 0 0.25rem;
+  }
+  .book-card .meta { font-family: "Inter", system-ui, sans-serif; font-size: 0.82rem; color: var(--muted); margin: 0 0 0.8rem; letter-spacing: 0.02em; }
+  .book-card .blurb { font-size: 1rem; line-height: 1.6; margin: 0 0 1.2rem; }
+  .book-card .cta .btn { padding: 0.6rem 1.05rem; font-size: 0.85rem; }
+  .coming {
+    border: 1.5px dashed rgba(23,21,15,0.25); border-radius: 6px;
+    aspect-ratio: 1600 / 2560; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 1.5rem; color: var(--muted);
+    font-family: "DM Serif Display", Georgia, serif; font-style: italic; font-size: 1.35rem; line-height: 1.3;
+    margin-bottom: 1.3rem;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--night); color: var(--muted-dark);
+    padding: 70px 0 50px;
+  }
+  footer .wrap { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; }
+  footer .big {
+    font-family: "DM Serif Display", Georgia, serif; color: var(--paper);
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1; margin: 0 0 1.2rem;
+  }
+  footer small { font-family: "Inter", system-ui, sans-serif; font-size: 0.8rem; }
+
+  /* ---------- Small screens ---------- */
+  @media (max-width: 820px) {
+    .hero { padding: 120px 0 90px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 3.5rem; }
+    .cover-stage { order: -1; }
+    .cover { width: min(250px, 62vw); }
+    .badge { width: 72px; height: 72px; font-size: 0.6rem; right: 10%; bottom: 4%; }
+    .about .wrap { grid-template-columns: 1fr; gap: 2rem; }
+    section { padding: 80px 0; }
+    nav a { margin-left: 1.1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="wordmark" href="#">Sey Fenn-Reef</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#books">Books</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO: the latest book ============ -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Debut novel · Out now on Kindle</p>
+      <h1>Sey<br><em>Fenn-Reef</em></h1>
+      <p class="lede">Comic fiction from somewhere far, far away. Start with <em>The Unemployed</em>: four weeks to find a job or he’s out. Well, not quite out, just somewhat out.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://www.amazon.co.uk/dp/B0HJP5R225" target="_blank" rel="noopener">Amazon UK <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HJP5R225" target="_blank" rel="noopener">Amazon US <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="cover-stage">
+      <span class="badge">Out<br>now</span>
+      <a class="cover" href="https://www.amazon.co.uk/dp/B0HJP5R225" target="_blank" rel="noopener" aria-label="The Unemployed on Amazon">
+        <img src="the-unemployed.jpg" alt="Cover of The Unemployed by Sey Fenn-Reef">
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <p class="section-label">About</p>
+      <h2>The author,<br>roughly speaking</h2>
+    </div>
+    <div class="bio">
+      <p>Born in a city far, far away from wherever it is he writes from, Sey Fenn-Reef, like many others and then some, was always an aspiring writer. This all changed in 2024 when he finally stopped aspiring, picked up the pen, and began work on his debut novel, <em>The Unemployed</em>. Well, he actually sat behind his computer and started typing, but that’s beside the point.</p>
+      <p>He is currently working on a new novel, and if procrastination doesn’t get in the way, he should have it all ready by 2126… or perhaps slightly earlier.</p>
+      <p class="pull">“…ready by <span>2126</span>, or perhaps slightly earlier.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKS ============ -->
+<section class="books" id="books">
+  <div class="wrap">
+    <div class="books-head">
+      <div>
+        <p class="section-label">Books</p>
+        <h2>On the shelf</h2>
+      </div>
+      <div class="cta">
+        <a class="btn btn-dark" href="https://www.amazon.co.uk/stores/Sey-Fenn-Reef/author/B0HTV9PTN6" target="_blank" rel="noopener">Author page · UK <span class="arrow">→</span></a>
+        <a class="btn btn-line" href="https://www.amazon.com/stores/Sey-Fenn-Reef/author/B0HTV9PTN6" target="_blank" rel="noopener">Author page · US <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="grid">
+
+      <!-- BOOK: to add a new book, copy from here ... -->
+      <article class="book-card">
+        <a class="thumb" href="https://www.amazon.co.uk/dp/B0HJP5R225" target="_blank" rel="noopener">
+          <img src="the-unemployed.jpg" alt="Cover of The Unemployed">
+        </a>
+        <h3>The Unemployed</h3>
+        <p class="meta">Novel · 2026 · Kindle &amp; Kindle Unlimited</p>
+        <p class="blurb">An absurd comedy about bureaucracy and bad decisions. Leave your logic at the door, and you are bound to laugh. At least once or twice. I make no promises.</p>
+        <div class="cta">
+          <a class="btn btn-line" href="https://www.amazon.co.uk/dp/B0HJP5R225" target="_blank" rel="noopener">Amazon UK</a>
+          <a class="btn btn-line" href="https://www.amazon.com/dp/B0HJP5R225" target="_blank" rel="noopener">Amazon US</a>
+        </div>
+      </article>
+      <!-- ... to here, paste it below, and change the title, image, text and links -->
+
+      <!-- PLACEHOLDER for the next book: delete this block when book two is out -->
+      <article class="book-card">
+        <div class="coming">Book two.<br>Due by 2126,<br>or slightly earlier.</div>
+        <h3>Coming soon</h3>
+        <p class="meta">Novel · in progress</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="big">Sey Fenn-Reef</p>
+      <div class="cta">
+        <a class="btn btn-ghost" href="https://www.amazon.co.uk/stores/Sey-Fenn-Reef/author/B0HTV9PTN6" target="_blank" rel="noopener">Follow on Amazon UK <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="https://www.amazon.com/stores/Sey-Fenn-Reef/author/B0HTV9PTN6" target="_blank" rel="noopener">Follow on Amazon US <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <small>© 2026 Sey Fenn-Reef</small>
+  </div>
+</footer>
+
+</body>
+</html>
